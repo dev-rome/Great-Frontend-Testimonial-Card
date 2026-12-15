@@ -79,7 +79,7 @@ Open `index.html` in your browser or use a local development server such as the 
 
 ## Live Demo
 
-[View Live Demo](https://melodic-mandazi-c8ee39.netlify.app/)
+[View Live Demo](https://gf-testimonial-card-project.netlify.app/)
 
 ## Repository
 
